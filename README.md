@@ -2,6 +2,8 @@
 
 > 飞书 AI 资讯机器人 · 开源精简版。定时抓取技术信息源，大模型生成结构化中文情报卡片，通过飞书长连接推送到手机。
 
+> 国内访问镜像（Gitee）：https://gitee.com/stackharbor-dev/feishu-tech-radar-lite
+
 ## 它能做什么
 
 - 多源抓取：官方 RSS / HackerNews / GitHub Trending / 掘金 / V2EX，适配器模式，新增信息源只需实现一个基类
