@@ -1,0 +1,8 @@
+# 脚本强制 LF，避免 Linux 容器里 CRLF 坏解释器
+*.sh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+# Windows 脚本保留 CRLF
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
