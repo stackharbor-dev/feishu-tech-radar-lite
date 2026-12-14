@@ -41,4 +41,4 @@ Python 3.11+ / httpx / feedparser / trafilatura / APScheduler / SQLAlchemy / lar
 
 ## License
 
-[MIT](./LICENSE)，版权所有 © 2026 `<替换为你的匿名技术ID>`
+[MIT](./LICENSE)，版权所有 © 2026 拾码（stackharbor）
